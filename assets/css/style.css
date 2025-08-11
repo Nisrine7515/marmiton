@@ -2,6 +2,11 @@
   box-sizing: border-box;
 }
 
+head > img {
+  width: 128px;
+  height: 30px;
+}
+
 body {
   background-color: #efefef;
   font-size: 16px;
@@ -13,6 +18,11 @@ section {
   padding: 60px, 30px;
 }
 
+h1 {
+  font-size: 50px solid;
+  color: #393c6c;
+}
+
 .first-title {
   text-align: center;
 }
@@ -22,8 +32,10 @@ img {
   height: 150px;
 }
 
-.h3-titre {
+.h2-titre {
   text-align: center;
+  font-size: 30px solid;
+  color: #393c6c;
 }
 
 .ingredients {
